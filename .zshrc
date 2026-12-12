@@ -91,6 +91,7 @@ alias ohmyzsh="nano ~/.oh-my-zsh"
 
 alias gw="./gradlew"
 
+alias gswm="git switch $(git_main_branch)"
 alias gswl="git switch -"
 
 alias be="bundle exec"

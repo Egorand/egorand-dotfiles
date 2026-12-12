@@ -48,4 +48,3 @@
 	new-branch = "!f() { git checkout -b \"egor.$(date +%y%m%d).$1\"; }; f"
 	nuke = !git reset --hard HEAD && git clean -fd
 	fpush = push --force-with-lease
-	gswm = switch main
